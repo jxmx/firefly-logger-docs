@@ -15,3 +15,12 @@
   <link rel="stylesheet" href="https://packetwarriors.com/static/style/1.5.0/css/pw-fonts.css" integrity="sha384-lwmStOCHQy1bHmFYsnpO0x/BD70OPXlTKw0bdWEU7equuDxzEvykwHT2zeamJlpL" crossorigin="anonymous">
   <link rel="stylesheet" href="https://packetwarriors.com/static/style/1.5.0/css/pw-zensical.css" integrity="sha384-nal3/Pv0leU2tebzBVowUXqEK5WDbN0Q/7lIU9oECYvMWRmJlC0slweL5wvxukMu" crossorigin="anonymous">
 {% endblock %}
+
+{#-
+  Drop a palette saved by the pre-Carbon & Signal theme (scheme
+  "allstarlink"), which would otherwise be restored onto <body> and leave
+  neither default nor slate active. Runs after Zensical defines __md_get.
+-#}
+{% block extrahead %}
+  <script>try{var p=__md_get("__palette");if(p&&p.color&&["default","slate"].indexOf(p.color.scheme)<0)localStorage.removeItem(__md_scope.pathname+".__palette")}catch(e){}</script>
+{% endblock %}

@@ -19,7 +19,7 @@
 }
 
 /* Show the Firefly symbol variant that matches the active scheme. */
-[data-md-color-scheme="default"] .md-logo img.pw-logo--dark,
+body:not([data-md-color-scheme="slate"]) .md-logo img.pw-logo--dark,
 [data-md-color-scheme="slate"] .md-logo img.pw-logo--light {
   display: none;
 }
