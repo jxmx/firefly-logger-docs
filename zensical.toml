@@ -28,8 +28,11 @@ nav = [
 
 [project.theme]
 variant = "classic"
-logo = "img/Firefly_Logo_150_100.webp"
-favicon = "img/favicon.ico"
+# Packet Warriors Carbon & Signal v1.5.0: template overrides load the
+# statically delivered tokens, fonts, adapter and Firefly logo.
+custom_dir = "overrides"
+font = false
+favicon = "https://packetwarriors.com/static/style/1.5.0/logos/firefly-icon.svg"
 features = [
   "content.code.copy",
   "navigation.footer",
@@ -45,8 +48,28 @@ features = [
   "toc.integrate",
 ]
 
-[project.theme.palette]
-scheme = "allstarlink"
+[[project.theme.palette]]
+media = "(prefers-color-scheme)"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun-moon"
+toggle.name = "Switch to light mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: light)"
+scheme = "default"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/sun"
+toggle.name = "Switch to dark mode"
+
+[[project.theme.palette]]
+media = "(prefers-color-scheme: dark)"
+scheme = "slate"
+primary = "custom"
+accent = "custom"
+toggle.icon = "lucide/moon"
+toggle.name = "Switch to system preference"
 
 [project.extra.consent]
 title = "Cookie consent"
