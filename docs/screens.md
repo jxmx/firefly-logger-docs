@@ -1,5 +1,12 @@
 # Screens
-The concept of "Screens" is the main UI paradigm in Firefly Logger. The following screens are available in the system.
+The concept of "Screens" is the main UI paradigm in Firefly Logger. Open any screen
+from the menu button (☰) at the top right; the menu groups them into **Operate**
+and **Export**. The following screens are available in the system.
+
+The half-circle button next to the menu switches the appearance between
+**Light**, **Dark**, and **System** (follow the device's setting). Each browser
+remembers its own choice, so a night-time operating position can stay dark while
+a projected scoreboard stays light.
 
 ## Logger
 The main logger interface used by most people. Each operator sets their operating

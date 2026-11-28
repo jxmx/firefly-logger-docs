@@ -12,7 +12,7 @@ FFDL has been tested on Windows, Linux, iOS, and Android using the
 native browsers on each platform. In short, if a reasonably recent
 browser can be installed, Firefly Logger will work for you.
 
-![Main Screent](img/fl-main.png)
+![Main Screen](img/fl-main.png)
 
 ## Features
 - Full client in a browser; operates seamlessly across multiple, low-powered devices such as old laptops running lightweight Linux, Pis, low-cost tablets
