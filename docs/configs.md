@@ -3,8 +3,9 @@
 There is minimal configuration necessary. 
 
 ## In-App Configuration Options
-Options needed for all installations are in the **Screens** -> 
-**Config Mgr**. The options should be self-explanatory.
+Options needed for all installations are on the **Config Mgr** screen,
+opened from the menu button (☰) at the top right of every screen. The
+options should be self-explanatory.
 
 ![Configuration](img/fl-configure.png)
 
