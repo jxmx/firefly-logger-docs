@@ -109,7 +109,7 @@ steps of this installation assume you are operating as the root user.
 17. Copy and paste in the following commands:
 
     ```bash
-    wget -O/tmp/pw.repo https://repo.packetwarriors.com/packetwarriors-repo_1.1-1.deb13_all.deb
+    wget -O/tmp/pw.repo https://repo.packetwarriors.com/packetwarriors-repo.deb
     dpkg -i /tmp/pw.repo
     apt update
     rm /tmp/pw.repo

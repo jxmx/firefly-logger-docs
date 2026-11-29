@@ -23,7 +23,7 @@ supported Debian release is as follows:
 
 1. Install the PacketWarriors software repository:
 ```
-wget -O/tmp/packetwarriors-repo.deb https://repo.packetwarriors.com/packetwarriors-repo_1.1-1.deb13_all.deb
+wget -O/tmp/packetwarriors-repo.deb https://repo.packetwarriors.com/packetwarriors-repo.deb
 dpkg -i /tmp/packetwarriors-repo.deb
 apt update
 ```
